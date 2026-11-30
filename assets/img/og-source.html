@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<title>YEA Plus — Open Graph source</title>
+<!--
+  Source for assets/img/og.png (1200 × 630). Not part of the site navigation.
+  Regenerate with:
+    /opt/google/chrome/chrome --headless=new --no-sandbox --disable-gpu \
+      --hide-scrollbars --force-device-scale-factor=1 --window-size=1200,630 \
+      --screenshot=assets/img/og.png assets/img/og-source.html
+  (Run from the repository root; any Chromium build works.)
+-->
+<style>
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/instrument-serif-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: italic;
+  font-weight: 400;
+  src: url("../fonts/instrument-serif-italic-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 100 900;
+  src: url("../fonts/archivo-latin.woff2") format("woff2");
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+body {
+  position: relative;
+  background: #f2ece2;
+  color: #14110f;
+  font-family: "Archivo", sans-serif;
+}
+.grid {
+  position: absolute; inset: 0;
+  background-image: linear-gradient(to right, rgba(20,17,15,.06) 1px, transparent 1px), linear-gradient(to bottom, rgba(20,17,15,.06) 1px, transparent 1px);
+  background-size: 80px 80px;
+  -webkit-mask-image: radial-gradient(circle at 65% 50%, #000, transparent 78%);
+}
+.plus {
+  position: absolute; top: -210px; right: -110px;
+  font-family: "Instrument Serif", serif; font-size: 700px; line-height: .7;
+  color: transparent; -webkit-text-stroke: 2px rgba(20,17,15,.07);
+}
+.orb {
+  position: absolute; width: 480px; height: 480px; right: 40px; top: 75px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, rgba(36,56,216,.18), rgba(36,56,216,.04) 52%, transparent 70%);
+}
+.brand { position: absolute; top: 54px; left: 64px; display: flex; align-items: center; gap: 13px; }
+.mark { width: 48px; height: 48px; }
+.brand b { font-size: 27px; font-weight: 800; letter-spacing: -.04em; line-height: 1; }
+.brand b span { color: #ff4a1c; }
+.brand small { display: block; margin-top: 5px; font-family: ui-monospace, monospace; font-size: 9px; letter-spacing: .17em; color: #6b6259; }
+.copy { position: absolute; left: 64px; top: 190px; width: 760px; }
+.kicker { display: flex; align-items: center; gap: 9px; font-family: ui-monospace, monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: #6b6259; }
+.kicker i { display: grid; place-items: center; width: 18px; height: 18px; border: 1px solid rgba(20,17,15,.3); color: #b8320b; font-style: normal; font-family: "Archivo", sans-serif; font-size: 12px; }
+h1 {
+  margin: 22px 0 0;
+  font-family: "Instrument Serif", Georgia, serif;
+  font-weight: 400;
+  font-size: 108px;
+  line-height: .86;
+  letter-spacing: -.045em;
+}
+h1 em { color: #ff4a1c; font-style: italic; }
+.foot { position: absolute; left: 64px; bottom: 52px; display: flex; align-items: center; gap: 18px; font-family: ui-monospace, monospace; font-size: 10px; letter-spacing: .13em; text-transform: uppercase; color: #6b6259; }
+.foot i { width: 34px; height: 1px; background: #ff4a1c; }
+.art { position: absolute; right: 54px; bottom: 48px; width: 250px; height: 250px; border-radius: 50%; border: 1px solid rgba(20,17,15,.22); display: grid; place-items: center; }
+.art::before { content: ""; position: absolute; inset: 22px; border: 1px dashed rgba(36,56,216,.65); border-radius: 50%; }
+.art .p { font-family: "Instrument Serif", serif; font-size: 210px; line-height: .6; color: #ff4a1c; transform: translateY(-4px); }
+.art .label { position: absolute; bottom: 32px; font-family: ui-monospace, monospace; font-size: 8px; letter-spacing: .22em; color: #14110f; }
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="plus">+</div>
+  <div class="orb"></div>
+  <div class="brand">
+    <svg class="mark" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#14110f"/><path d="M26 12h12v14h14v12H38v14H26V38H12V26h14z" fill="#f6f0e6"/><circle cx="52" cy="12" r="6" fill="#ff4a1c"/></svg>
+    <div><b>YEA<span>+</span></b><small>INDEPENDENT SOFTWARE STUDIO</small></div>
+  </div>
+  <div class="copy">
+    <div class="kicker"><i>+</i><span>Quiet software, built with care</span></div>
+    <h1>Quiet software<br>for a <em>loud</em> world.</h1>
+  </div>
+  <div class="foot"><span>Small tools</span><i></i><span>Big quiet</span><i></i><span>On your terms</span></div>
+  <div class="art"><span class="p">+</span><span class="label">YEA+ / 2026</span></div>
+</body>
+</html>

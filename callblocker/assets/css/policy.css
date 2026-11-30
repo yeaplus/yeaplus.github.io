@@ -1,0 +1,195 @@
+/* ==========================================================================
+   Privacy policy page
+   ========================================================================== */
+
+.policy-hero {
+  position: relative; overflow: hidden; isolation: isolate;
+  padding: 152px 0 62px;
+  border-bottom: 1px solid var(--border);
+}
+.policy-hero-inner { position: relative; max-width: 900px; }
+.back-link {
+  display: inline-flex; align-items: center; gap: 8px;
+  margin-bottom: 28px; font-size: 12.5px; color: var(--muted);
+  transition: color 0.2s;
+}
+.back-link:hover { color: var(--lime); }
+.back-link .ico { width: 15px; height: 15px; }
+.policy-hero h1 {
+  margin: 16px 0 18px;
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 5.4vw, 4.3rem);
+  line-height: 1; letter-spacing: -0.05em;
+}
+.policy-app { font-size: 14px; color: var(--muted); }
+.policy-app b { color: var(--text); font-weight: 600; }
+.policy-app code, .policy-sec code {
+  padding: 2px 6px; border-radius: 5px;
+  background: var(--surface-2); border: 1px solid var(--border);
+  font-family: var(--font-mono); font-size: 12px; color: var(--muted);
+}
+.policy-updated {
+  display: inline-flex; align-items: center; gap: 8px;
+  margin-top: 20px; padding: 7px 13px; border-radius: 99px;
+  border: 1px solid var(--border); background: var(--surface);
+  font-size: 12px; color: var(--muted);
+}
+.policy-updated .ico { width: 14px; height: 14px; color: var(--lime); }
+
+.policy-layout {
+  display: grid; grid-template-columns: 258px minmax(0, 1fr);
+  gap: 64px; align-items: start;
+  padding-top: 56px; padding-bottom: 90px;
+}
+.policy-aside {
+  position: sticky; top: 104px;
+  display: flex; flex-direction: column; gap: 16px;
+}
+.toc { padding: 21px; border-radius: 16px; border: 1px solid var(--border); background: var(--surface); }
+.toc h2 {
+  margin-bottom: 12px;
+  font-size: 10px; font-weight: 700; letter-spacing: 0.16em;
+  text-transform: uppercase; color: var(--faint);
+}
+.toc ol { counter-reset: toc; }
+.toc li { counter-increment: toc; }
+.toc a {
+  display: flex; gap: 10px; padding: 6px 0;
+  font-size: 12px; line-height: 1.45; color: var(--muted);
+  transition: color 0.2s;
+}
+.toc a::before {
+  content: counter(toc, decimal-leading-zero);
+  flex: none; padding-top: 1px;
+  font-family: var(--font-mono); font-size: 9.5px; color: var(--faint);
+  transition: color 0.2s;
+}
+.toc a:hover, .toc a.is-active { color: var(--lime); }
+.toc a:hover::before, .toc a.is-active::before { color: var(--lime); }
+.policy-pledge {
+  display: flex; flex-direction: column; gap: 7px;
+  padding: 20px; border-radius: 16px;
+  border: 1px solid rgba(200, 245, 91, 0.26);
+  background: linear-gradient(160deg, var(--lime-soft), transparent 80%);
+}
+.pledge-icon {
+  width: 34px; height: 34px; margin-bottom: 3px; border-radius: 10px;
+  display: grid; place-items: center;
+  background: var(--lime); color: var(--on-lime);
+}
+.pledge-icon .ico { width: 18px; height: 18px; }
+.policy-pledge b { font-size: 12.5px; }
+.policy-pledge p { font-size: 11.5px; line-height: 1.6; color: var(--muted); }
+.policy-pledge .text-link { margin-top: 4px; font-size: 11.5px; }
+
+.policy-article { min-width: 0; max-width: 830px; }
+.policy-intro p { margin-bottom: 15px; font-size: 15.5px; line-height: 1.78; color: var(--muted); }
+.policy-intro p:last-child { margin-bottom: 0; }
+.policy-sec {
+  margin-top: 42px; padding-top: 42px;
+  border-top: 1px solid var(--border);
+  scroll-margin-top: 100px;
+}
+.sec-head { display: flex; align-items: baseline; gap: 13px; margin-bottom: 16px; }
+.sec-num {
+  flex: none; padding: 3px 7px; border-radius: 6px;
+  background: var(--lime-soft); color: var(--lime);
+  font-family: var(--font-mono); font-size: 11px; line-height: 1.5;
+}
+.policy-sec h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+  line-height: 1.25; letter-spacing: -0.03em;
+}
+.policy-sec p { margin-bottom: 13px; font-size: 14px; line-height: 1.8; color: var(--muted); }
+.policy-sec p:last-child { margin-bottom: 0; }
+.policy-strong { font-weight: 600; color: var(--text) !important; }
+.policy-callout {
+  display: flex; align-items: flex-start; gap: 11px;
+  margin: 16px 0 4px; padding: 15px 17px;
+  border-radius: 12px; border: 1px solid var(--border);
+  background: var(--surface-2);
+}
+.policy-callout .ico { width: 17px; height: 17px; flex: none; margin-top: 3px; color: var(--lime); }
+.policy-callout p { margin: 0; font-size: 13px; line-height: 1.65; color: var(--text); }
+.policy-callout-warn .ico { color: var(--amber); }
+.policy-callout-warn { border-color: rgba(255, 207, 112, 0.28); background: rgba(255, 207, 112, 0.05); }
+
+.perm-table { margin: 10px 0 16px; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
+.perm-row {
+  display: grid; grid-template-columns: 0.78fr 1.22fr; gap: 18px;
+  padding: 13px 17px; border-top: 1px solid var(--border);
+  font-size: 12.5px; line-height: 1.6; color: var(--muted);
+}
+.perm-row:first-child { border-top: 0; }
+.perm-row-head {
+  padding-top: 11px; padding-bottom: 11px;
+  background: var(--surface-2);
+  font-size: 9.5px; font-weight: 700; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--faint);
+}
+.perm-name { display: flex; align-items: flex-start; gap: 9px; color: var(--text); }
+.perm-name .ico { width: 16px; height: 16px; flex: none; margin-top: 3px; color: var(--lime); }
+.perm-name b { display: block; font-size: 12.5px; font-weight: 600; line-height: 1.45; }
+.perm-name code {
+  display: inline-block; margin-top: 2px; padding: 0;
+  background: none; border: 0;
+  font-size: 9.5px; color: var(--faint);
+}
+.opt-chip {
+  display: inline-block; margin-left: 7px; padding: 1px 6px;
+  border-radius: 99px; border: 1px solid var(--border-2);
+  font-size: 8.5px; font-weight: 600; font-style: normal;
+  letter-spacing: 0.06em; text-transform: uppercase; color: var(--faint);
+  vertical-align: 1px; white-space: nowrap;
+}
+.policy-link {
+  display: inline-flex; align-items: center; gap: 9px;
+  margin-top: 4px; padding: 10px 14px; border-radius: 10px;
+  border: 1px solid rgba(200, 245, 91, 0.26); background: var(--lime-soft);
+  color: var(--lime); font-size: 12.5px; font-weight: 600;
+  transition: background-color 0.2s, transform 0.2s;
+}
+.policy-link:hover { background: rgba(200, 245, 91, 0.18); transform: translateY(-1px); }
+.policy-link .ico { width: 15px; height: 15px; }
+.policy-link .ico-end { opacity: 0.65; }
+
+.contact-card { margin-top: 8px; border: 1px solid var(--border); border-radius: 16px; background: var(--surface); overflow: hidden; }
+.contact-row { display: flex; align-items: center; gap: 13px; padding: 15px 17px; border-top: 1px solid var(--border); }
+.contact-row:first-child { border-top: 0; }
+.contact-icon {
+  width: 36px; height: 36px; border-radius: 10px; flex: none;
+  display: grid; place-items: center;
+  background: var(--surface-2); border: 1px solid var(--border); color: var(--lime);
+}
+.contact-icon .ico { width: 17px; height: 17px; }
+.contact-row > span:nth-child(2) { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.contact-row small { font-size: 9px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--faint); }
+.contact-row b { font-size: 13.5px; }
+.contact-row a { font-size: 12.5px; color: var(--text); word-break: break-all; transition: color 0.2s; }
+.contact-row a:hover { color: var(--lime); }
+.copy-btn {
+  width: 32px; height: 32px; margin-left: auto; flex: none;
+  display: grid; place-items: center;
+  border-radius: 8px; border: 1px solid var(--border);
+  background: transparent; color: var(--muted);
+  transition: color 0.2s, border-color 0.2s;
+}
+.copy-btn:hover { color: var(--lime); border-color: var(--lime); }
+.copy-btn .ico { width: 14px; height: 14px; }
+.policy-footer {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  margin-top: 54px; padding-top: 24px; border-top: 1px solid var(--border);
+}
+.policy-footer p { font-size: 11px; color: var(--faint); }
+
+@media print {
+  .site-header, .site-footer, .policy-aside, .back-link, .policy-footer .btn, .toast, .skip-link { display: none !important; }
+  body { background: #fff; color: #000; }
+  .policy-hero { padding: 20px 0; border: 0; }
+  .policy-layout { display: block; padding: 0; }
+  .policy-article { max-width: none; }
+  .policy-sec { break-inside: avoid; }
+  .policy-sec p, .policy-intro p { color: #222; }
+  .policy-callout, .perm-table, .contact-card { border-color: #ccc; background: #fafafa; }
+}
