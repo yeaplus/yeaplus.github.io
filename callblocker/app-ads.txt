@@ -1,0 +1,3 @@
+# YEA+ Call Blocker (com.yeaplus.callblocker)
+# Developer website: https://yeaplus.github.io
+google.com, pub-2131461096444442, DIRECT
