@@ -1,10 +1,7 @@
-Coloque aqui o APK assinado do YEA+ Call Blocker.
+O YEA+ Call Blocker é distribuído oficialmente pela Google Play:
 
-Nome esperado por padrão:
-  yeaplus-callblocker-1.0.0.apk
+https://play.google.com/store/apps/details?id=com.yeaplus.callblocker
 
-Se usar outro nome, ajuste SITE.apk em ../assets/js/i18n.js.
-
-O APK gerado em app/android/app/build/outputs/apk/release/ é unsigned
-(app-release-unsigned.apk) e precisa ser assinado com a sua chave antes
-de ser publicado.
+Não é necessário hospedar um APK neste site. O botão principal de download e
+o selo do Google Play usam o endereço definido em SITE.playStore, no arquivo
+../assets/js/i18n.js.

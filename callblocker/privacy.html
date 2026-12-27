@@ -11,12 +11,12 @@
 <meta property="og:type" content="article">
 <meta property="og:title" content="Privacy Policy — YEA+ Call Blocker">
 <meta property="og:description" content="On-device storage, permissions explained, AdMob, children's privacy, licensing and contact.">
-<meta property="og:image" content="https://yeaplus.github.io/assets/img/og.png">
+<meta property="og:image" content="https://yeaplus.github.io/callblocker/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="twitter:image" content="https://yeaplus.github.io/assets/img/og.png">
-<meta property="og:url" content="https://yeaplus.github.io/privacy.html">
-<link rel="canonical" href="https://yeaplus.github.io/privacy.html">
+<meta name="twitter:image" content="https://yeaplus.github.io/callblocker/assets/img/og.png">
+<meta property="og:url" content="https://yeaplus.github.io/callblocker/privacy.html">
+<link rel="canonical" href="https://yeaplus.github.io/callblocker/privacy.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -143,7 +143,7 @@
       <span class="eyebrow reveal" style="--i:1"><i></i><span data-i18n="pol.eyebrow">Legal</span></span>
       <h1 class="reveal" style="--i:2"><span data-i18n="pol.title">Privacy Policy</span></h1>
       <p class="policy-app reveal" style="--i:3"><span data-i18n="pol.for">For</span> <b>YEA+ Call Blocker</b> · <code>com.yeaplus.callblocker</code></p>
-      <div class="policy-updated reveal" style="--i:4"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg><span data-i18n="pol.updated">Last updated: November 28, 2026</span></div>
+      <div class="policy-updated reveal" style="--i:4"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg><span data-i18n="pol.updated">Last updated: December 27, 2026</span></div>
     </div>
   </section>
 
@@ -177,7 +177,7 @@
 
       <section class="policy-sec reveal" id="s1">
         <header class="sec-head"><span class="sec-num">01</span><h2 data-i18n="pol.s1.title">Information Collection and Use</h2></header>
-        <p data-i18n="pol.s1.p1">YEA+ Call Blocker was designed to protect your privacy. We do not collect, store on external servers, share or sell your personal data.</p>
+        <p data-i18n="pol.s1.p1">YEA+ Call Blocker was designed to protect your privacy. We do not collect, store on external servers, share or sell your call data.</p>
         <p data-i18n="pol.s1.p2">The app works offline on your device for its core call-blocking functionality. All block lists, settings and history are stored exclusively in your device's local memory. If you uninstall the app, this data is permanently deleted.</p>
         <div class="policy-callout">
           <svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg>
@@ -194,8 +194,8 @@
             <span data-i18n="pol.s2.colWhy">Why it is used</span>
           </div>
           <div class="perm-row">
-            <span class="perm-name"><svg class="ico" aria-hidden="true"><use href="#i-list"/></svg><span><b data-i18n="pol.s2.pCallLog">Call log</b><code>READ_CALL_LOG</code></span></span>
-            <span data-i18n="pol.s2.pCallLogWhy">Used to identify incoming calls and apply the blocking rules. This data stays on the device.</span>
+            <span class="perm-name"><svg class="ico" aria-hidden="true"><use href="#i-list"/></svg><span><b data-i18n="pol.s2.pCallLog">In-app history</b><code data-i18n="pol.s2.pCallLogCode">No READ_CALL_LOG</code></span></span>
+            <span data-i18n="pol.s2.pCallLogWhy">YEA+ keeps its own local history of screened calls. It does not request READ_CALL_LOG or read the Android system call log.</span>
           </div>
           <div class="perm-row">
             <span class="perm-name"><svg class="ico" aria-hidden="true"><use href="#i-shield-check"/></svg><span><b data-i18n="pol.s2.pScreening">Call screening</b><code>CALL_SCREENING</code></span></span>
@@ -210,16 +210,17 @@
             <span data-i18n="pol.s2.pContactsWhy">Used only if you choose to block or allow calls based on your contact list.</span>
           </div>
         </div>
-        <p class="policy-strong" data-i18n="pol.s2.p2">No data obtained through these permissions is sent to YEA+ or to third parties.</p>
+        <p class="policy-strong" data-i18n="pol.s2.p2">Call, contact and history data obtained through these permissions is not sent to YEA+ or to third parties.</p>
       </section>
 
       <section class="policy-sec reveal" id="s3">
         <header class="sec-head"><span class="sec-num">03</span><h2 data-i18n="pol.s3.title">Ads and Third-Party Services (AdMob)</h2></header>
-        <p data-i18n="pol.s3.p1">YEA+ Call Blocker is a free app. To keep it free, it may show ads provided by Google AdMob and its advertising partners.</p>
+        <p data-i18n="pol.s3.p1">YEA+ Call Blocker is a free app. To keep it free, it shows a banner ad provided by Google AdMob and its advertising partners.</p>
         <p data-i18n="pol.s3.p2">Google AdMob may collect and use device identifiers (such as the Android advertising ID), approximate location and usage data to provide personalised or non-personalised ads, in accordance with Google's privacy policies.</p>
+        <p data-i18n="pol.s3.pConsent">In the European Economic Area, the United Kingdom and Switzerland, we use Google's User Messaging Platform (UMP) to ask for your consent before personalised ads are shown. If you do not consent, you may still see non-personalised or limited ads.</p>
         <div class="policy-callout policy-callout-warn">
           <svg class="ico" aria-hidden="true"><use href="#i-info"/></svg>
-          <p data-i18n="pol.s3.callout">You can manage your ad preferences or turn off personalisation at any time in your Android settings: Settings → Google → Ads.</p>
+          <p data-i18n="pol.s3.callout">You can review or change your consent choice in the app’s privacy options. You can also manage ad personalisation in Android settings: Settings → Google → Ads.</p>
         </div>
         <p data-i18n="pol.s3.p3">AdMob's handling of information is governed by Google's own privacy policy. YEA+ does not receive your call lists, numbers or call history through the advertising SDK.</p>
       </section>

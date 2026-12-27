@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://yeaplus.github.io/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <loc>https://yeaplus.github.io/callblocker/</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://yeaplus.github.io/privacy.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <loc>https://yeaplus.github.io/callblocker/privacy.html</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yeaplus.github.io/sitemap.xml
+Sitemap: https://yeaplus.github.io/callblocker/sitemap.xml

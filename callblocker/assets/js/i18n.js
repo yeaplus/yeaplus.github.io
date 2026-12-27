@@ -8,7 +8,7 @@
 
   const SITE = {
     email: "yeapictures@gmail.com",
-    apk: "downloads/yeaplus-callblocker-1.0.0.apk"
+    playStore: "https://play.google.com/store/apps/details?id=com.yeaplus.callblocker"
   };
 
   const SUPPORTED = ["en", "es", "pt"];
@@ -59,7 +59,7 @@
 
   function siteHref(key) {
     if (key === "email") return "mailto:" + SITE.email;
-    if (key === "apk") return SITE.apk;
+    if (key === "play-store") return SITE.playStore;
     return null;
   }
 

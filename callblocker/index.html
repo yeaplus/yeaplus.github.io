@@ -11,13 +11,13 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="YEA+ Call Blocker — Quiet calls. Clear mind.">
 <meta property="og:description" content="Screen unwanted calls before they interrupt your day. Everything decided on your phone.">
-<meta property="og:image" content="https://yeaplus.github.io/assets/img/og.png">
+<meta property="og:image" content="https://yeaplus.github.io/callblocker/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="twitter:image" content="https://yeaplus.github.io/assets/img/og.png">
+<meta name="twitter:image" content="https://yeaplus.github.io/callblocker/assets/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta property="og:url" content="https://yeaplus.github.io/">
-<link rel="canonical" href="https://yeaplus.github.io/">
+<meta property="og:url" content="https://yeaplus.github.io/callblocker/">
+<link rel="canonical" href="https://yeaplus.github.io/callblocker/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -52,6 +52,8 @@
   "softwareVersion": "1.0.0",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "description": "On-device call screening with number, prefix, custom-list, unknown and private caller blocking, plus an allowlist that always wins.",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.yeaplus.callblocker",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.yeaplus.callblocker",
   "publisher": { "@type": "Organization", "name": "YEA+" }
 }
 </script>
@@ -80,7 +82,12 @@
   <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19.5v-15M6 10.5l6-6 6 6"/></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M7.6 3.6 9.9 8 8 9.9c1 2.1 3 4.1 5.1 5.1l1.9-1.9 4.4 2.3v3c0 .9-.7 1.6-1.6 1.6C10.2 20 4 13.8 4 6.2c0-.9.7-1.6 1.6-1.6z"/></symbol>
   <symbol id="i-phone-off" viewBox="0 0 24 24"><path d="M7.6 3.6 9.9 8 8 9.9c1 2.1 3 4.1 5.1 5.1l1.9-1.9 4.4 2.3v3c0 .9-.7 1.6-1.6 1.6C10.2 20 4 13.8 4 6.2c0-.9.7-1.6 1.6-1.6z"/><path d="M3 3l18 18"/></symbol>
-  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7.5 4.8v14.4L19.5 12z"/></symbol>
+  <symbol id="i-google-play" viewBox="0 0 24 24">
+    <path fill="#00d2ff" d="M3.6 2.3v19.4L14.2 12z"/>
+    <path fill="#00f076" d="M3.6 2.3 17.7 9.2 14.2 12z"/>
+    <path fill="#ffce00" d="m14.2 12 3.5-2.8 3.1 1.8c.9.5.9 1.5 0 2l-3.1 1.8z"/>
+    <path fill="#ff3a44" d="M3.6 21.7 17.7 14.8 14.2 12z"/>
+  </symbol>
   <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.4"/><path d="m3.6 7 8.4 6 8.4-6"/></symbol>
   <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9.5 6 6 6-6"/></symbol>
   <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2.8c.7 5 3.5 7.8 8.5 8.5-5 .7-7.8 3.5-8.5 8.5-.7-5-3.5-7.8-8.5-8.5 5-.7 7.8-3.5 8.5-8.5z"/></symbol>
@@ -656,11 +663,11 @@
         <details class="perm reveal" open>
           <summary>
             <span class="perm-icon"><svg class="ico"><use href="#i-list"/></svg></span>
-            <span class="perm-title"><b data-i18n="perm.calllog.t">Call log</b><small>READ_CALL_LOG</small></span>
+            <span class="perm-title"><b data-i18n="perm.calllog.t">In-app history</b><small data-i18n="perm.calllog.code">No READ_CALL_LOG</small></span>
             <span class="perm-badge"><svg class="ico"><use href="#i-lock"/></svg><span data-i18n="perm.badge">Stays on device</span></span>
             <svg class="ico perm-chev"><use href="#i-chevron"/></svg>
           </summary>
-          <p data-i18n="perm.calllog.b">Used to identify incoming calls and apply your blocking rules. The data never leaves the phone.</p>
+          <p data-i18n="perm.calllog.b">YEA+ keeps its own local history of screened calls. It does not request READ_CALL_LOG or read the Android system call log.</p>
         </details>
         <details class="perm reveal" style="--i:1">
           <summary>
@@ -705,7 +712,7 @@
       <div class="faq-list reveal" style="--i:1">
         <details class="faq-item">
           <summary><span data-i18n="faq.q1">Is YEA+ really free?</span><svg class="ico"><use href="#i-chevron"/></svg></summary>
-          <p data-i18n="faq.a1">Yes. The app is free to download. Ads, when present in a release, are provided by Google AdMob — the privacy policy explains what that involves.</p>
+          <p data-i18n="faq.a1">Yes. The app is free to download from Google Play. It shows a banner ad provided by Google AdMob; where consent is required, the app asks before personalised ads are shown.</p>
         </details>
         <details class="faq-item">
           <summary><span data-i18n="faq.q2">Does it work offline?</span><svg class="ico"><use href="#i-chevron"/></svg></summary>
@@ -741,9 +748,9 @@
           <h2 data-i18n="dl.title">Take back your quiet.</h2>
           <p class="lead" data-i18n="dl.lead">Install YEA+ Call Blocker, grant the screening role once, and let the shield answer the calls you never wanted.</p>
           <div class="dl-actions">
-            <a class="btn btn-primary btn-lg" href="#" data-site="apk">
-              <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>
-              <span data-i18n="dl.apk">Download the APK</span>
+            <a class="btn btn-primary btn-lg btn-play-store" href="https://play.google.com/store/apps/details?id=com.yeaplus.callblocker" data-site="play-store" target="_blank" rel="noopener noreferrer">
+              <svg class="play-logo" aria-hidden="true" focusable="false"><use href="#i-google-play"/></svg>
+              <span data-i18n="dl.play">Download on Google Play</span>
             </a>
             <a class="btn btn-ghost btn-lg" href="privacy.html">
               <svg class="ico" aria-hidden="true"><use href="#i-shield-check"/></svg>
@@ -755,15 +762,18 @@
             <span><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="dl.note2">Version 1.0.0</span></span>
             <span><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="dl.note3">Free to download</span></span>
           </div>
-          <p class="dl-play-note" data-i18n="dl.playNote">Google Play listing coming soon. Until then, install the signed APK from the download link.</p>
+          <p class="dl-play-note" data-i18n="dl.playNote">Now available on Google Play. Install it from the official listing to receive updates automatically.</p>
         </div>
-        <div class="dl-visual" aria-hidden="true">
-          <div class="app-tile">
+        <div class="dl-visual">
+          <div class="app-tile" aria-hidden="true">
             <svg viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#c8f55b"/><path d="M32 11.5 48 18v12.4c0 9.6-6.3 17.6-16 21.9-9.7-4.3-16-12.3-16-21.9V18z" fill="#0d1411"/><path d="m24.4 31.8 5.3 5.4L40 24.9" fill="none" stroke="#c8f55b" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <b>YEA+</b><small data-i18n="brand.sub">CALL BLOCKER</small>
           </div>
           <div class="dl-badges">
-            <span class="dl-badge"><svg class="ico"><use href="#i-play"/></svg><span><small>Google Play</small><b data-i18n="dl.soon">Coming soon</b></span></span>
+            <a class="dl-badge" href="https://play.google.com/store/apps/details?id=com.yeaplus.callblocker" data-site="play-store" target="_blank" rel="noopener noreferrer" data-i18n-attr="aria-label:dl.playAria" aria-label="Get YEA+ Call Blocker on Google Play">
+              <svg class="play-logo" aria-hidden="true" focusable="false"><use href="#i-google-play"/></svg>
+              <span><small data-i18n="dl.playBadgeTop">Get it on</small><b>Google Play</b></span>
+            </a>
           </div>
         </div>
       </div>
